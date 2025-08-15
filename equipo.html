@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Nuestro Equipo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+    }
+
+    header, footer {
+      background: #002244;
+      color: white;
+      text-align: center;
+      padding: 1em;
+    }
+
+    nav {
+      background: #003366;
+      overflow: hidden;
+    }
+
+    nav a {
+      float: left;
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+
+    nav a:hover {
+      background: #0059b3;
+    }
+
+    .container {
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .equipo {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .abogado {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      padding: 20px;
+      width: 250px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+
+    .abogado:hover {
+      transform: translateY(-5px);
+    }
+
+    .abogado img {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin-bottom: 15px;
+      border: 3px solid #002244;
+    }
+
+    .abogado p {
+      margin: 0;
+      font-size: 16px;
+    }
+
+    .abogado strong {
+      display: block;
+      font-size: 18px;
+      margin-bottom: 5px;
+      color: #002244;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      width: 60px;
+      height: 60px;
+      bottom: 20px;
+      right: 20px;
+      background-color: #25d366;
+      color: white;
+      border-radius: 50px;
+      text-align: center;
+      font-size: 30px;
+      box-shadow: 2px 2px 3px #999;
+      z-index: 100;
+    }
+
+    .whatsapp-float i {
+      margin-top: 15px;
+    }
+
+    footer p {
+      margin: 0;
+    }
+  </style>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<header><h1>Nuestro Equipo</h1></header>
+
+<nav>
+  <a href="index.html">Inicio</a>
+  <a href="firma.html">Nuestra Firma</a>
+  <a href="equipo.html">Nuestro Equipo</a>
+  <a href="servicios.html">Servicios</a>
+  <a href="contacto.html">Contacto</a>
+</nav>
+
+<div class="container">
+  <div class="equipo">
+    <div class="abogado">
+      <img src="https://img.freepik.com/foto-gratis/joven-confiado_1098-20868.jpg" alt="Juan Pérez">
+      <p><strong>Lic. Juan Pérez</strong>Especialista en Derecho Penal</p>
+    </div>
+    <div class="abogado">
+      <img src="https://img.freepik.com/foto-gratis/retrato-hermoso-mujer-joven-posicion-pared-gris_231208-10760.jpg" alt="Ana Gómez">
+      <p><strong>Lic. Ana Gómez</strong>Especialista en Derecho Familiar</p>
+    </div>
+    <div class="abogado">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.hCfHyL8u8XAbreXuaiTMQgHaHZ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Carlos Ruiz">
+      <p><strong>Lic. Carlos Ruiz</strong>Especialista en Derecho Corporativo</p>
+    </div>
+  </div>
+</div>
+
+<a href="https://wa.me/5215555555555" class="whatsapp-float" target="_blank">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<footer><p>&copy; 2025 Gómez & Asociados</p></footer>
+
+</body>
+</html>
